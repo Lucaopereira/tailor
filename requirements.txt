@@ -1,0 +1,22 @@
+# Dependências do Sistema de Recrutamento
+
+# Interface Web (Gradio para deploy)
+gradio>=4.0.0
+
+# IA - Geração de queries com Claude (opcional)
+anthropic>=0.18.0
+
+# IA - Geração de queries com Gemini (opcional)
+google-generativeai>=0.8.0
+
+# Interface Desktop (Tkinter - built-in no Python)
+# Scraping e Automação (opcional - não usado no deploy)
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Export e Análise de Dados (opcional)
+openpyxl>=3.1.0
+pandas>=2.0.0
+
+# Gerenciamento de variáveis de ambiente
+python-dotenv>=1.0.0
